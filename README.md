@@ -1,6 +1,9 @@
-# Instagram Message Deleter Script
+# Instagram Message Deleter Scripts
 
-This script automates the process of deleting your messages in an Instagram direct message conversation. It uses color detection to identify your messages (typically blue) and then systematically unsends them.
+This repository contains two scripts to automate the process of deleting your messages in an Instagram direct message conversation. They use color detection to identify your messages (typically blue) and then systematically unsend them.
+
+-   `instagram_message_deleter.js`: The original stable version.
+-   `instagram_message_deleter_optimized.js`: A faster, optimized version that may be less stable.
 
 ## How to Use
 
@@ -13,7 +16,9 @@ This script automates the process of deleting your messages in an Instagram dire
     *   **Firefox:** Press `Ctrl+Shift+K` (Windows/Linux) or `Cmd+Option+K` (Mac).
     *   **Safari:** You may need to enable the Develop menu first (Preferences > Advanced > Show Develop menu in menu bar). Then press `Cmd+Option+C`.
 
-4.  **Copy the script:** Open the `instagram_message_deleter.js` file and copy the entire contents.
+4.  **Copy the script:**
+    *   For the stable version, open `instagram_message_deleter.js` and copy the entire contents.
+    *   For the faster version, open `instagram_message_deleter_optimized.js` and copy the entire contents.
 
 5.  **Paste and run the script:** Paste the copied script into the developer console and press `Enter`.
 
@@ -32,6 +37,6 @@ The script will automatically perform the following actions:
 
 ## Disclaimer
 
-*   This script is for educational purposes only.
-*   Use this script at your own risk. The developers are not responsible for any consequences of using this script.
-*   Instagram may update its website, which could break this script. If you encounter issues, please check for an updated version.
+*   These scripts are for educational purposes only.
+*   Use these scripts at your own risk. The developers are not responsible for any consequences of using these scripts.
+*   Instagram may update its website, which could break these scripts. If you encounter issues, please check for an updated version.
